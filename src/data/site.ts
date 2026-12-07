@@ -33,7 +33,7 @@ export const THANKS_LIST: ThanksPerson[] = [
   { name: '北尘', tier: 'gold' },
   { name: 'fasfuah', tier: 'gold' },
   { name: 'advan10', tier: 'gold' },
-  { name: 'ColdBreeze', tier: 'gold' },
+  { name: '小晴同学', tier: 'gold' },
   { name: 'ShirayukiKanade', tier: 'gold' },
   { name: '神秘人', tier: 'gold' },
   { name: 'MCJPG', tier: 'gold' },
