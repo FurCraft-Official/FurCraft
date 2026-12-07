@@ -1,3 +1,6 @@
 node_modules
-docs/.vitepress/cache
-docs/.vitepress/dist
+dist
+dist-ssr
+*.local
+*.tsbuildinfo
+.DS_Store

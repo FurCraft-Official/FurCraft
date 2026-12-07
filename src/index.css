@@ -1,0 +1,172 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: "Plus Jakarta Sans", "Noto Sans SC", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  }
+
+  body {
+    background-color: #faf8f5;
+    color: #1f1d1a;
+    @apply antialiased transition-colors duration-200;
+  }
+
+  .dark body {
+    background-color: #141312;
+    color: #f3efe9;
+  }
+
+  ::selection {
+    background-color: #d96b5c33;
+    color: #1f1d1a;
+  }
+
+  .dark ::selection {
+    background-color: #e68a7c44;
+    color: #f3efe9;
+  }
+}
+
+/* Flowing thanks wall (inspired by lonely-land/friends-page-idea) */
+@keyframes thanks-marquee {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+  to {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+@keyframes thanks-fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes rainbow-flow {
+  0% {
+    background-position: 0% 50%;
+  }
+  100% {
+    background-position: 200% 50%;
+  }
+}
+
+.thanks-rainbow {
+  background-image: linear-gradient(
+    90deg,
+    #e05263,
+    #e89438,
+    #4caf50,
+    #2f9cf4,
+    #8c5ce6,
+    #e05263
+  );
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: rainbow-flow 5s linear infinite;
+}
+
+.thanks-gold {
+  background-image: linear-gradient(
+    110deg,
+    #9c6908 0%,
+    #cc9214 28%,
+    #f6da73 48%,
+    #c6890f 68%,
+    #9c6908 100%
+  );
+  background-size: 220% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: rainbow-flow 4.5s linear infinite;
+}
+
+.dark .thanks-gold {
+  background-image: linear-gradient(
+    110deg,
+    #c9941e 0%,
+    #f0c44d 28%,
+    #fff3b8 48%,
+    #e2ac2b 68%,
+    #c9941e 100%
+  );
+}
+
+.thanks-silver {
+  background-image: linear-gradient(
+    110deg,
+    #525c68 0%,
+    #8592a1 28%,
+    #cfd8e3 48%,
+    #7a8796 68%,
+    #525c68 100%
+  );
+  background-size: 220% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: rainbow-flow 5s linear infinite;
+}
+
+.dark .thanks-silver {
+  background-image: linear-gradient(
+    110deg,
+    #8c98a6 0%,
+    #c4ced9 28%,
+    #f5f8fc 48%,
+    #b6c2cf 68%,
+    #8c98a6 100%
+  );
+}
+
+.thanks-hero-title {
+  font-size: clamp(26px, min(6.2vw, 8.2vh), 68px);
+  line-height: 1.3;
+}
+
+/* Dinnerbone upside-down text easter egg */
+html.dinnerbone
+  :is(
+    h1,
+    h2,
+    h3,
+    p,
+    dt,
+    dd,
+    li,
+    a,
+    button,
+    div:not(:has(h1, h2, h3, p, dt, dd, li, a, button, div, img, svg, canvas)),
+    span:not(:has(h1, h2, h3, p, dt, dd, li, a, button, div, img, svg, canvas))
+  ):not(.no-dinnerbone):not(.no-dinnerbone *) {
+  transform: rotate(180deg);
+  transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+html.dinnerbone
+  :is(
+    h1,
+    h2,
+    h3,
+    p,
+    dt,
+    dd,
+    li,
+    a,
+    button,
+    div:not(:has(h1, h2, h3, p, dt, dd, li, a, button, div, img, svg, canvas)),
+    span:not(:has(h1, h2, h3, p, dt, dd, li, a, button, div, img, svg, canvas))
+  )
+  * {
+  transform: none !important;
+}
