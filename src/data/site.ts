@@ -50,6 +50,7 @@ export const THANKS_LIST: ThanksPerson[] = [
   { name: 'GodReal', tier: 'silver' },
   { name: 'Lonely', tier: 'silver' },
   { name: 'JIUSHIER', tier: 'silver' },
+  { name: '海盐柠檬茶', tier: 'silver' },
   // 普通
   { name: 'Bin_bin', tier: 'normal' },
   { name: 'lol', tier: 'normal' },
