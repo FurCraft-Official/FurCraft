@@ -127,6 +127,12 @@ export const FRIEND_LINKS: FriendLink[] = [
     description: '简单纯粹，在未知中探索。在尝试中找到尽可能优的生存体验。与玩家一起，携手出发。',
     url: 'https://www.craft233.top/',
   },
+  {
+    title: 'FuzzStar',
+    avatar: 'https://mc.fuzstar.net/favicon.svg',
+    description: '愿你在星港，遇见同好，也遇见自己',
+    url: 'https://mc.fuzstar.net/',
+  },
 ]
 
 export interface FaqItem {
