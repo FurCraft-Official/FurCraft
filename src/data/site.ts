@@ -10,6 +10,7 @@ export interface FriendLink {
   avatar: string
   description: string
   url: string
+  tag?: string
 }
 
 export interface DonateMethod {
@@ -126,12 +127,14 @@ export const FRIEND_LINKS: FriendLink[] = [
     avatar: 'https://res.neokoni.ink/craft233/img/craft233_logo.svg',
     description: '简单纯粹，在未知中探索。在尝试中找到尽可能优的生存体验。与玩家一起，携手出发。',
     url: 'https://www.craft233.top/',
+    tag: '生存社区',
   },
   {
     title: 'FuzzStar',
     avatar: 'https://mc.fuzstar.net/favicon.svg',
     description: '愿你在星港，遇见同好，也遇见自己',
     url: 'https://mc.fuzstar.net/',
+    tag: '暖绒星港',
   },
 ]
 
